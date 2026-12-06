@@ -1,7 +1,7 @@
 # Dimensional Descent and Geometric Play: How Orthogonal Projection Remainder ($P_2 = 1 - P_1$) Generates 3D Diversity from Higher-Dimensional Symmetry
 # 3次元への次元降下による幾何学的遊び：直交射影の剰余（ $P_2 = 1 - P_1$ ）がいかに高次元対称性から3次元の多様性と個性を生み出すか
 
-**Author:** Moriaki Mizuno (MU-300 / Jayhawk)  
+**Author:** Moriaki Mizuno (MU-300)  
 **License:** CC0 1.0 Universal (Public Domain Dedication)
 
 ---
@@ -9,10 +9,10 @@
 ## Scope and Axiomatic Boundaries / 考察の射程と公理的境界
 
 * **English:**  
-  This repository establishes an ontological, non-metric, and purely algebraic framework explaining how a deterministic, scale-free higher-dimensional architecture ($E_8 / H_4 / F_4 / S^3$) gives rise to apparent fluctuation, individuality, and morphological diversity upon projection descent into 3-dimensional space. Human-defined measurement units, continuous physical time, and stochastic mutation or collision hypotheses are strictly excluded. Biological forms are examined exclusively through the dual archetypes of **flowering plants** and **butterflies**, governed by orthogonal projection ($P_1 + P_2 = 1, \, P_1 P_2 = 0$), discrete cyclic frame rates ($C_n$), and boundary apoptosis.
+  This repository establishes an ontological, non-metric, and purely algebraic framework explaining how a deterministic, scale-free higher-dimensional architecture ($E_8 / H_4 / F_4 / S^3$) gives rise to apparent fluctuation, individuality, and morphological diversity upon projection descent into 3-dimensional space. Measurement units, continuous physical time, and stochastic mutation or collision hypotheses are strictly excluded. Biological forms are examined exclusively through the dual archetypes of **flowering plants** and **butterflies**, governed by orthogonal projection ($P_1 + P_2 = 1, \, P_1 P_2 = 0$), discrete cyclic frame rates ($C_n$), and boundary apoptosis.
 
 * **日本語:**  
-  本リポジトリは、決定論的かつスケール不変な高次元幾何学構造（ $E_8 / H_4 / F_4 / S^3$ ）が3次元空間へと射影降下する際に、いかにして見かけ上の「ゆらぎ」「個性」「形態的多様性」を生み出すかを説明する存在論的・非計量・純粋代数の枠組みを提示する。人間が定義した計量単位、連続的な物理時間、および偶然の突然変異や天体衝突仮説は一切排除されている。生命の形態は、直交射影（ $P_1 + P_2 = 1, \, P_1 P_2 = 0$ ）、離散巡回フレームレート（ $C_n$ ）、および境界アポトーシスによって規定される**花植物**および**蝶**の双対的原型のみを対象として考察される。
+  本リポジトリは、決定論的かつスケール不変な高次元幾何学構造（ $E_8 / H_4 / F_4 / S^3$ ）が3次元空間へと射影降下する際に、いかにして見かけ上の「ゆらぎ」「個性」「形態的多様性」を生み出すかを説明する存在論的・非計量・純粋代数の枠組みを提示する。計量単位、連続的な物理時間、および偶然の突然変異や天体衝突仮説は一切排除されている。生命の形態は、直交射影（ $P_1 + P_2 = 1, \, P_1 P_2 = 0$ ）、離散巡回フレームレート（ $C_n$ ）、および境界アポトーシスによって規定される**花植物**および**蝶**の双対的原型のみを対象として考察される。
 
 ---
 
