@@ -2,7 +2,8 @@
 # 3次元への次元降下による幾何学的遊び：直交射影の剰余（ $P_2 = 1 - P_1$ ）がいかに高次元対称性から3次元の多様性と個性を生み出すか
 
 **Author:** Moriaki Mizuno (MU-300)  
-**License:** CC0 1.0 Universal (Public Domain Dedication)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475351.svg)](https://doi.org/10.5281/zenodo.25475351)
+<br>**License:** CC0 1.0 Universal (Public Domain Dedication)
 
 ---
 
